@@ -1,0 +1,39 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    float x;
+    cout << "Enter your percentage: ";
+    cin >> x;
+
+    if (x < 0 || x > 100)
+    {
+        cout << "Enter a value between 0 and 100";
+    }
+
+    if (x > 90 && x <= 100)
+    {
+        cout << "CGPA = 10";
+    }
+    else if (x > 80 && x <= 90)
+    {
+        cout << "CGPA = 9";
+    }
+    else if (x > 70 && x <= 80)
+    {
+        cout << "CGPA = 8";
+    }
+    else if (x > 60 && x <= 70)
+    {
+        cout << "CGPA = 7";
+    }
+    else if (x >= 50 && x <= 60)
+    {
+        cout << "CGPA = 6";
+    }
+    else if (x > 0 && x < 50)
+    {
+        cout << "Fail";
+    }
+}
